@@ -1,0 +1,402 @@
+2026-12-04 00:51:47,603 | INFO | Threaded server started on 127.0.0.1:5000
+2026-12-04 00:52:11,060 | INFO | Client connected: ('127.0.0.1', 51737)
+2026-12-04 00:52:11,061 | INFO | Client connected: ('127.0.0.1', 51739)
+2026-12-04 00:52:11,061 | INFO | Client ('127.0.0.1', 51737) sent command: PING
+2026-12-04 00:52:11,061 | INFO | Client connected: ('127.0.0.1', 51736)
+2026-12-04 00:52:11,062 | INFO | Client connected: ('127.0.0.1', 51740)
+2026-12-04 00:52:11,062 | INFO | Client ('127.0.0.1', 51737) sent command: QUIT
+2026-12-04 00:52:11,062 | INFO | Client ('127.0.0.1', 51739) sent command: PING
+2026-12-04 00:52:11,062 | INFO | Client connected: ('127.0.0.1', 51741)
+2026-12-04 00:52:11,062 | INFO | Client disconnected: ('127.0.0.1', 51737)
+2026-12-04 00:52:11,063 | INFO | Client ('127.0.0.1', 51740) sent command: PING
+2026-12-04 00:52:11,063 | INFO | Client connected: ('127.0.0.1', 51738)
+2026-12-04 00:52:11,063 | INFO | Client connected: ('127.0.0.1', 51742)
+2026-12-04 00:52:11,063 | INFO | Client ('127.0.0.1', 51741) sent command: PING
+2026-12-04 00:52:11,063 | INFO | Client ('127.0.0.1', 51736) sent command: PING
+2026-12-04 00:52:11,063 | INFO | Client connected: ('127.0.0.1', 51744)
+2026-12-04 00:52:11,064 | INFO | Client ('127.0.0.1', 51739) sent command: QUIT
+2026-12-04 00:52:11,064 | INFO | Client connected: ('127.0.0.1', 51743)
+2026-12-04 00:52:11,064 | INFO | Client connected: ('127.0.0.1', 51747)
+2026-12-04 00:52:11,064 | INFO | Client connected: ('127.0.0.1', 51745)
+2026-12-04 00:52:11,064 | INFO | Client connected: ('127.0.0.1', 51746)
+2026-12-04 00:52:11,065 | INFO | Client ('127.0.0.1', 51738) sent command: PING
+2026-12-04 00:52:11,065 | INFO | Client ('127.0.0.1', 51742) sent command: PING
+2026-12-04 00:52:11,065 | INFO | Client connected: ('127.0.0.1', 51748)
+2026-12-04 00:52:11,065 | INFO | Client ('127.0.0.1', 51740) sent command: QUIT
+2026-12-04 00:52:11,066 | INFO | Client connected: ('127.0.0.1', 51749)
+2026-12-04 00:52:11,066 | INFO | Client ('127.0.0.1', 51744) sent command: PING
+2026-12-04 00:52:11,066 | INFO | Client ('127.0.0.1', 51736) sent command: QUIT
+2026-12-04 00:52:11,066 | INFO | Client ('127.0.0.1', 51743) sent command: PING
+2026-12-04 00:52:11,066 | INFO | Client connected: ('127.0.0.1', 51750)
+2026-12-04 00:52:11,067 | INFO | Client ('127.0.0.1', 51745) sent command: PING
+2026-12-04 00:52:11,067 | INFO | Client ('127.0.0.1', 51746) sent command: PING
+2026-12-04 00:52:11,067 | INFO | Client ('127.0.0.1', 51738) sent command: QUIT
+2026-12-04 00:52:11,067 | INFO | Client ('127.0.0.1', 51742) sent command: QUIT
+2026-12-04 00:52:11,067 | INFO | Client ('127.0.0.1', 51748) sent command: PING
+2026-12-04 00:52:11,068 | INFO | Client connected: ('127.0.0.1', 51752)
+2026-12-04 00:52:11,068 | INFO | Client connected: ('127.0.0.1', 51751)
+2026-12-04 00:52:11,068 | INFO | Client ('127.0.0.1', 51747) sent command: PING
+2026-12-04 00:52:11,068 | INFO | Client connected: ('127.0.0.1', 51753)
+2026-12-04 00:52:11,068 | INFO | Client disconnected: ('127.0.0.1', 51739)
+2026-12-04 00:52:11,069 | INFO | Client connected: ('127.0.0.1', 51754)
+2026-12-04 00:52:11,069 | INFO | Client disconnected: ('127.0.0.1', 51740)
+2026-12-04 00:52:11,069 | INFO | Client ('127.0.0.1', 51745) sent command: QUIT
+2026-12-04 00:52:11,069 | INFO | Client ('127.0.0.1', 51749) sent command: PING
+2026-12-04 00:52:11,069 | INFO | Client connected: ('127.0.0.1', 51756)
+2026-12-04 00:52:11,070 | INFO | Client disconnected: ('127.0.0.1', 51738)
+2026-12-04 00:52:11,070 | INFO | Client disconnected: ('127.0.0.1', 51742)
+2026-12-04 00:52:11,070 | INFO | Client ('127.0.0.1', 51748) sent command: QUIT
+2026-12-04 00:52:11,070 | INFO | Client connected: ('127.0.0.1', 51758)
+2026-12-04 00:52:11,070 | INFO | Client ('127.0.0.1', 51752) sent command: PING
+2026-12-04 00:52:11,070 | INFO | Client ('127.0.0.1', 51751) sent command: PING
+2026-12-04 00:52:11,071 | INFO | Client disconnected: ('127.0.0.1', 51736)
+2026-12-04 00:52:11,071 | INFO | Client ('127.0.0.1', 51747) sent command: QUIT
+2026-12-04 00:52:11,071 | INFO | Client ('127.0.0.1', 51746) sent command: QUIT
+2026-12-04 00:52:11,071 | INFO | Client connected: ('127.0.0.1', 51760)
+2026-12-04 00:52:11,071 | INFO | Client ('127.0.0.1', 51741) sent command: QUIT
+2026-12-04 00:52:11,071 | INFO | Client connected: ('127.0.0.1', 51761)
+2026-12-04 00:52:11,072 | INFO | Client ('127.0.0.1', 51743) sent command: QUIT
+2026-12-04 00:52:11,072 | INFO | Client connected: ('127.0.0.1', 51762)
+2026-12-04 00:52:11,072 | INFO | Client connected: ('127.0.0.1', 51755)
+2026-12-04 00:52:11,072 | INFO | Client ('127.0.0.1', 51758) sent command: PING
+2026-12-04 00:52:11,072 | INFO | Client connected: ('127.0.0.1', 51759)
+2026-12-04 00:52:11,072 | INFO | Client ('127.0.0.1', 51753) sent command: PING
+2026-12-04 00:52:11,073 | INFO | Client ('127.0.0.1', 51744) sent command: QUIT
+2026-12-04 00:52:11,073 | INFO | Client ('127.0.0.1', 51754) sent command: PING
+2026-12-04 00:52:11,073 | INFO | Client disconnected: ('127.0.0.1', 51746)
+2026-12-04 00:52:11,073 | INFO | Client ('127.0.0.1', 51749) sent command: QUIT
+2026-12-04 00:52:11,073 | INFO | Client disconnected: ('127.0.0.1', 51741)
+2026-12-04 00:52:11,073 | INFO | Client ('127.0.0.1', 51750) sent command: PING
+2026-12-04 00:52:11,074 | INFO | Client ('127.0.0.1', 51756) sent command: PING
+2026-12-04 00:52:11,074 | INFO | Client disconnected: ('127.0.0.1', 51743)
+2026-12-04 00:52:11,074 | INFO | Client connected: ('127.0.0.1', 51768)
+2026-12-04 00:52:11,074 | INFO | Client connected: ('127.0.0.1', 51763)
+2026-12-04 00:52:11,074 | INFO | Client ('127.0.0.1', 51762) sent command: PING
+2026-12-04 00:52:11,074 | INFO | Client ('127.0.0.1', 51751) sent command: QUIT
+2026-12-04 00:52:11,074 | INFO | Client connected: ('127.0.0.1', 51775)
+2026-12-04 00:52:11,074 | INFO | Client connected: ('127.0.0.1', 51764)
+2026-12-04 00:52:11,075 | INFO | Client disconnected: ('127.0.0.1', 51747)
+2026-12-04 00:52:11,075 | INFO | Client ('127.0.0.1', 51753) sent command: QUIT
+2026-12-04 00:52:11,075 | INFO | Client disconnected: ('127.0.0.1', 51744)
+2026-12-04 00:52:11,075 | INFO | Client connected: ('127.0.0.1', 51771)
+2026-12-04 00:52:11,075 | INFO | Client ('127.0.0.1', 51754) sent command: QUIT
+2026-12-04 00:52:11,075 | INFO | Client connected: ('127.0.0.1', 51766)
+2026-12-04 00:52:11,075 | INFO | Client disconnected: ('127.0.0.1', 51749)
+2026-12-04 00:52:11,075 | INFO | Client connected: ('127.0.0.1', 51757)
+2026-12-04 00:52:11,076 | INFO | Client disconnected: ('127.0.0.1', 51748)
+2026-12-04 00:52:11,076 | INFO | Client connected: ('127.0.0.1', 51774)
+2026-12-04 00:52:11,076 | INFO | Client connected: ('127.0.0.1', 51767)
+2026-12-04 00:52:11,076 | INFO | Client ('127.0.0.1', 51752) sent command: QUIT
+2026-12-04 00:52:11,076 | INFO | Client ('127.0.0.1', 51755) sent command: PING
+2026-12-04 00:52:11,077 | INFO | Client ('127.0.0.1', 51758) sent command: QUIT
+2026-12-04 00:52:11,077 | INFO | Client ('127.0.0.1', 51759) sent command: PING
+2026-12-04 00:52:11,077 | INFO | Client connected: ('127.0.0.1', 51770)
+2026-12-04 00:52:11,077 | INFO | Client connected: ('127.0.0.1', 51765)
+2026-12-04 00:52:11,077 | INFO | Client ('127.0.0.1', 51775) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51760) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client disconnected: ('127.0.0.1', 51753)
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51761) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client connected: ('127.0.0.1', 51773)
+2026-12-04 00:52:11,078 | INFO | Client disconnected: ('127.0.0.1', 51754)
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51766) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client connected: ('127.0.0.1', 51779)
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51768) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51774) sent command: PING
+2026-12-04 00:52:11,078 | INFO | Client ('127.0.0.1', 51767) sent command: PING
+2026-12-04 00:52:11,079 | INFO | Client disconnected: ('127.0.0.1', 51752)
+2026-12-04 00:52:11,079 | INFO | Client disconnected: ('127.0.0.1', 51751)
+2026-12-04 00:52:11,079 | INFO | Client disconnected: ('127.0.0.1', 51758)
+2026-12-04 00:52:11,079 | INFO | Client connected: ('127.0.0.1', 51776)
+2026-12-04 00:52:11,079 | INFO | Client ('127.0.0.1', 51764) sent command: PING
+2026-12-04 00:52:11,079 | INFO | Client ('127.0.0.1', 51770) sent command: PING
+2026-12-04 00:52:11,079 | INFO | Client connected: ('127.0.0.1', 51777)
+2026-12-04 00:52:11,079 | INFO | Client connected: ('127.0.0.1', 51784)
+2026-12-04 00:52:11,080 | INFO | Client connected: ('127.0.0.1', 51772)
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51777) sent command: PING
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51761) sent command: QUIT
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51756) sent command: QUIT
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51757) sent command: PING
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51766) sent command: QUIT
+2026-12-04 00:52:11,080 | INFO | Client connected: ('127.0.0.1', 51769)
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51763) sent command: PING
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51762) sent command: QUIT
+2026-12-04 00:52:11,080 | INFO | Client ('127.0.0.1', 51774) sent command: QUIT
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51767) sent command: QUIT
+2026-12-04 00:52:11,081 | INFO | Client connected: ('127.0.0.1', 51783)
+2026-12-04 00:52:11,081 | INFO | Client connected: ('127.0.0.1', 51785)
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51776) sent command: PING
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51775) sent command: QUIT
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51770) sent command: QUIT
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51771) sent command: PING
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51750) sent command: QUIT
+2026-12-04 00:52:11,081 | INFO | Client ('127.0.0.1', 51773) sent command: PING
+2026-12-04 00:52:11,082 | INFO | Client ('127.0.0.1', 51777) sent command: QUIT
+2026-12-04 00:52:11,082 | INFO | Client ('127.0.0.1', 51779) sent command: PING
+2026-12-04 00:52:11,082 | INFO | Client ('127.0.0.1', 51768) sent command: QUIT
+2026-12-04 00:52:11,082 | INFO | Client connected: ('127.0.0.1', 51781)
+2026-12-04 00:52:11,082 | INFO | Client ('127.0.0.1', 51757) sent command: QUIT
+2026-12-04 00:52:11,082 | INFO | Client connected: ('127.0.0.1', 51782)
+2026-12-04 00:52:11,082 | INFO | Client ('127.0.0.1', 51755) sent command: QUIT
+2026-12-04 00:52:11,082 | INFO | Client disconnected: ('127.0.0.1', 51762)
+2026-12-04 00:52:11,082 | INFO | Client disconnected: ('127.0.0.1', 51774)
+2026-12-04 00:52:11,082 | INFO | Client disconnected: ('127.0.0.1', 51745)
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51765) sent command: PING
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51785) sent command: PING
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51776) sent command: QUIT
+2026-12-04 00:52:11,083 | INFO | Client connected: ('127.0.0.1', 51778)
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51784) sent command: PING
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51771) sent command: QUIT
+2026-12-04 00:52:11,083 | INFO | Client connected: ('127.0.0.1', 51780)
+2026-12-04 00:52:11,083 | INFO | Client ('127.0.0.1', 51773) sent command: QUIT
+2026-12-04 00:52:11,083 | INFO | Client disconnected: ('127.0.0.1', 51756)
+2026-12-04 00:52:11,083 | INFO | Client disconnected: ('127.0.0.1', 51768)
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51769) sent command: PING
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51763) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51759) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client disconnected: ('127.0.0.1', 51755)
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51783) sent command: PING
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51760) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51765) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51785) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51772) sent command: PING
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51778) sent command: PING
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51784) sent command: QUIT
+2026-12-04 00:52:11,084 | INFO | Client disconnected: ('127.0.0.1', 51771)
+2026-12-04 00:52:11,084 | INFO | Client ('127.0.0.1', 51780) sent command: PING
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51773)
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51757)
+2026-12-04 00:52:11,085 | INFO | Client ('127.0.0.1', 51769) sent command: QUIT
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51763)
+2026-12-04 00:52:11,085 | INFO | Client ('127.0.0.1', 51764) sent command: QUIT
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51770)
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51776)
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51750)
+2026-12-04 00:52:11,085 | INFO | Client disconnected: ('127.0.0.1', 51785)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51777)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51766)
+2026-12-04 00:52:11,086 | INFO | Client ('127.0.0.1', 51779) sent command: QUIT
+2026-12-04 00:52:11,086 | INFO | Client ('127.0.0.1', 51781) sent command: PING
+2026-12-04 00:52:11,086 | INFO | Client ('127.0.0.1', 51780) sent command: QUIT
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51759)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51769)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51760)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51765)
+2026-12-04 00:52:11,086 | INFO | Client ('127.0.0.1', 51772) sent command: QUIT
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51784)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51767)
+2026-12-04 00:52:11,086 | INFO | Client disconnected: ('127.0.0.1', 51775)
+2026-12-04 00:52:11,087 | INFO | Client ('127.0.0.1', 51783) sent command: QUIT
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51764)
+2026-12-04 00:52:11,087 | INFO | Client ('127.0.0.1', 51778) sent command: QUIT
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51779)
+2026-12-04 00:52:11,087 | INFO | Client ('127.0.0.1', 51781) sent command: QUIT
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51761)
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51783)
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51780)
+2026-12-04 00:52:11,087 | INFO | Client ('127.0.0.1', 51782) sent command: PING
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51781)
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51772)
+2026-12-04 00:52:11,087 | INFO | Client disconnected: ('127.0.0.1', 51778)
+2026-12-04 00:52:11,088 | INFO | Client ('127.0.0.1', 51782) sent command: QUIT
+2026-12-04 00:52:11,088 | INFO | Client disconnected: ('127.0.0.1', 51782)
+2026-12-04 00:52:50,761 | INFO | Async server started on 127.0.0.1:5001
+2026-12-04 00:52:55,586 | INFO | Client connected: ('127.0.0.1', 65411)
+2026-12-04 00:52:55,586 | INFO | Client connected: ('127.0.0.1', 65413)
+2026-12-04 00:52:55,587 | INFO | Client ('127.0.0.1', 65413) sent command: PING
+2026-12-04 00:52:55,587 | INFO | Client connected: ('127.0.0.1', 65412)
+2026-12-04 00:52:55,587 | INFO | Client ('127.0.0.1', 65411) sent command: PING
+2026-12-04 00:52:55,587 | INFO | Client ('127.0.0.1', 65412) sent command: PING
+2026-12-04 00:52:55,588 | INFO | Client connected: ('127.0.0.1', 65410)
+2026-12-04 00:52:55,588 | INFO | Client ('127.0.0.1', 65410) sent command: PING
+2026-12-04 00:52:55,588 | INFO | Client connected: ('127.0.0.1', 65414)
+2026-12-04 00:52:55,588 | INFO | Client ('127.0.0.1', 65413) sent command: QUIT
+2026-12-04 00:52:55,589 | INFO | Client ('127.0.0.1', 65414) sent command: PING
+2026-12-04 00:52:55,589 | INFO | Client connected: ('127.0.0.1', 65416)
+2026-12-04 00:52:55,589 | INFO | Client ('127.0.0.1', 65411) sent command: QUIT
+2026-12-04 00:52:55,589 | INFO | Client ('127.0.0.1', 65412) sent command: QUIT
+2026-12-04 00:52:55,589 | INFO | Client ('127.0.0.1', 65416) sent command: PING
+2026-12-04 00:52:55,590 | INFO | Client connected: ('127.0.0.1', 65415)
+2026-12-04 00:52:55,590 | INFO | Client ('127.0.0.1', 65410) sent command: QUIT
+2026-12-04 00:52:55,590 | INFO | Client disconnected: ('127.0.0.1', 65413)
+2026-12-04 00:52:55,590 | INFO | Client ('127.0.0.1', 65415) sent command: PING
+2026-12-04 00:52:55,590 | INFO | Client connected: ('127.0.0.1', 65409)
+2026-12-04 00:52:55,591 | INFO | Client ('127.0.0.1', 65414) sent command: QUIT
+2026-12-04 00:52:55,591 | INFO | Client disconnected: ('127.0.0.1', 65411)
+2026-12-04 00:52:55,591 | INFO | Client disconnected: ('127.0.0.1', 65412)
+2026-12-04 00:52:55,591 | INFO | Client ('127.0.0.1', 65409) sent command: PING
+2026-12-04 00:52:55,591 | INFO | Client connected: ('127.0.0.1', 65419)
+2026-12-04 00:52:55,591 | INFO | Client ('127.0.0.1', 65416) sent command: QUIT
+2026-12-04 00:52:55,592 | INFO | Client disconnected: ('127.0.0.1', 65410)
+2026-12-04 00:52:55,592 | INFO | Client ('127.0.0.1', 65419) sent command: PING
+2026-12-04 00:52:55,592 | INFO | Client connected: ('127.0.0.1', 65418)
+2026-12-04 00:52:55,592 | INFO | Client ('127.0.0.1', 65415) sent command: QUIT
+2026-12-04 00:52:55,592 | INFO | Client disconnected: ('127.0.0.1', 65414)
+2026-12-04 00:52:55,593 | INFO | Client ('127.0.0.1', 65418) sent command: PING
+2026-12-04 00:52:55,593 | INFO | Client connected: ('127.0.0.1', 65420)
+2026-12-04 00:52:55,593 | INFO | Client ('127.0.0.1', 65409) sent command: QUIT
+2026-12-04 00:52:55,593 | INFO | Client disconnected: ('127.0.0.1', 65416)
+2026-12-04 00:52:55,593 | INFO | Client ('127.0.0.1', 65420) sent command: PING
+2026-12-04 00:52:55,593 | INFO | Client connected: ('127.0.0.1', 65417)
+2026-12-04 00:52:55,593 | INFO | Client ('127.0.0.1', 65419) sent command: QUIT
+2026-12-04 00:52:55,594 | INFO | Client disconnected: ('127.0.0.1', 65415)
+2026-12-04 00:52:55,594 | INFO | Client ('127.0.0.1', 65417) sent command: PING
+2026-12-04 00:52:55,594 | INFO | Client connected: ('127.0.0.1', 65421)
+2026-12-04 00:52:55,594 | INFO | Client ('127.0.0.1', 65418) sent command: QUIT
+2026-12-04 00:52:55,594 | INFO | Client disconnected: ('127.0.0.1', 65409)
+2026-12-04 00:52:55,594 | INFO | Client ('127.0.0.1', 65421) sent command: PING
+2026-12-04 00:52:55,595 | INFO | Client connected: ('127.0.0.1', 65422)
+2026-12-04 00:52:55,595 | INFO | Client ('127.0.0.1', 65420) sent command: QUIT
+2026-12-04 00:52:55,595 | INFO | Client disconnected: ('127.0.0.1', 65419)
+2026-12-04 00:52:55,595 | INFO | Client ('127.0.0.1', 65422) sent command: PING
+2026-12-04 00:52:55,595 | INFO | Client connected: ('127.0.0.1', 65423)
+2026-12-04 00:52:55,595 | INFO | Client ('127.0.0.1', 65417) sent command: QUIT
+2026-12-04 00:52:55,596 | INFO | Client disconnected: ('127.0.0.1', 65418)
+2026-12-04 00:52:55,596 | INFO | Client ('127.0.0.1', 65423) sent command: PING
+2026-12-04 00:52:55,596 | INFO | Client connected: ('127.0.0.1', 65424)
+2026-12-04 00:52:55,596 | INFO | Client ('127.0.0.1', 65421) sent command: QUIT
+2026-12-04 00:52:55,596 | INFO | Client disconnected: ('127.0.0.1', 65420)
+2026-12-04 00:52:55,596 | INFO | Client ('127.0.0.1', 65424) sent command: PING
+2026-12-04 00:52:55,597 | INFO | Client connected: ('127.0.0.1', 65426)
+2026-12-04 00:52:55,597 | INFO | Client ('127.0.0.1', 65422) sent command: QUIT
+2026-12-04 00:52:55,597 | INFO | Client disconnected: ('127.0.0.1', 65417)
+2026-12-04 00:52:55,597 | INFO | Client ('127.0.0.1', 65426) sent command: PING
+2026-12-04 00:52:55,597 | INFO | Client connected: ('127.0.0.1', 65425)
+2026-12-04 00:52:55,597 | INFO | Client ('127.0.0.1', 65423) sent command: QUIT
+2026-12-04 00:52:55,598 | INFO | Client disconnected: ('127.0.0.1', 65421)
+2026-12-04 00:52:55,598 | INFO | Client ('127.0.0.1', 65425) sent command: PING
+2026-12-04 00:52:55,598 | INFO | Client connected: ('127.0.0.1', 65427)
+2026-12-04 00:52:55,598 | INFO | Client ('127.0.0.1', 65424) sent command: QUIT
+2026-12-04 00:52:55,598 | INFO | Client disconnected: ('127.0.0.1', 65422)
+2026-12-04 00:52:55,599 | INFO | Client ('127.0.0.1', 65427) sent command: PING
+2026-12-04 00:52:55,599 | INFO | Client connected: ('127.0.0.1', 65428)
+2026-12-04 00:52:55,599 | INFO | Client ('127.0.0.1', 65426) sent command: QUIT
+2026-12-04 00:52:55,599 | INFO | Client disconnected: ('127.0.0.1', 65423)
+2026-12-04 00:52:55,599 | INFO | Client ('127.0.0.1', 65428) sent command: PING
+2026-12-04 00:52:55,599 | INFO | Client connected: ('127.0.0.1', 65429)
+2026-12-04 00:52:55,599 | INFO | Client ('127.0.0.1', 65425) sent command: QUIT
+2026-12-04 00:52:55,600 | INFO | Client disconnected: ('127.0.0.1', 65424)
+2026-12-04 00:52:55,600 | INFO | Client ('127.0.0.1', 65429) sent command: PING
+2026-12-04 00:52:55,600 | INFO | Client connected: ('127.0.0.1', 65430)
+2026-12-04 00:52:55,600 | INFO | Client ('127.0.0.1', 65427) sent command: QUIT
+2026-12-04 00:52:55,600 | INFO | Client disconnected: ('127.0.0.1', 65426)
+2026-12-04 00:52:55,600 | INFO | Client ('127.0.0.1', 65430) sent command: PING
+2026-12-04 00:52:55,601 | INFO | Client connected: ('127.0.0.1', 65431)
+2026-12-04 00:52:55,601 | INFO | Client ('127.0.0.1', 65428) sent command: QUIT
+2026-12-04 00:52:55,601 | INFO | Client disconnected: ('127.0.0.1', 65425)
+2026-12-04 00:52:55,601 | INFO | Client ('127.0.0.1', 65431) sent command: PING
+2026-12-04 00:52:55,601 | INFO | Client connected: ('127.0.0.1', 65432)
+2026-12-04 00:52:55,601 | INFO | Client ('127.0.0.1', 65429) sent command: QUIT
+2026-12-04 00:52:55,602 | INFO | Client disconnected: ('127.0.0.1', 65427)
+2026-12-04 00:52:55,602 | INFO | Client ('127.0.0.1', 65432) sent command: PING
+2026-12-04 00:52:55,602 | INFO | Client connected: ('127.0.0.1', 65433)
+2026-12-04 00:52:55,602 | INFO | Client ('127.0.0.1', 65430) sent command: QUIT
+2026-12-04 00:52:55,602 | INFO | Client disconnected: ('127.0.0.1', 65428)
+2026-12-04 00:52:55,603 | INFO | Client ('127.0.0.1', 65433) sent command: PING
+2026-12-04 00:52:55,603 | INFO | Client connected: ('127.0.0.1', 65434)
+2026-12-04 00:52:55,603 | INFO | Client ('127.0.0.1', 65431) sent command: QUIT
+2026-12-04 00:52:55,603 | INFO | Client disconnected: ('127.0.0.1', 65429)
+2026-12-04 00:52:55,603 | INFO | Client ('127.0.0.1', 65434) sent command: PING
+2026-12-04 00:52:55,603 | INFO | Client connected: ('127.0.0.1', 65435)
+2026-12-04 00:52:55,603 | INFO | Client ('127.0.0.1', 65432) sent command: QUIT
+2026-12-04 00:52:55,604 | INFO | Client disconnected: ('127.0.0.1', 65430)
+2026-12-04 00:52:55,604 | INFO | Client ('127.0.0.1', 65435) sent command: PING
+2026-12-04 00:52:55,604 | INFO | Client connected: ('127.0.0.1', 65437)
+2026-12-04 00:52:55,604 | INFO | Client ('127.0.0.1', 65433) sent command: QUIT
+2026-12-04 00:52:55,604 | INFO | Client disconnected: ('127.0.0.1', 65431)
+2026-12-04 00:52:55,604 | INFO | Client ('127.0.0.1', 65437) sent command: PING
+2026-12-04 00:52:55,604 | INFO | Client connected: ('127.0.0.1', 65436)
+2026-12-04 00:52:55,605 | INFO | Client ('127.0.0.1', 65434) sent command: QUIT
+2026-12-04 00:52:55,605 | INFO | Client disconnected: ('127.0.0.1', 65432)
+2026-12-04 00:52:55,605 | INFO | Client ('127.0.0.1', 65436) sent command: PING
+2026-12-04 00:52:55,605 | INFO | Client connected: ('127.0.0.1', 65438)
+2026-12-04 00:52:55,605 | INFO | Client ('127.0.0.1', 65435) sent command: QUIT
+2026-12-04 00:52:55,606 | INFO | Client disconnected: ('127.0.0.1', 65433)
+2026-12-04 00:52:55,606 | INFO | Client ('127.0.0.1', 65438) sent command: PING
+2026-12-04 00:52:55,606 | INFO | Client connected: ('127.0.0.1', 65439)
+2026-12-04 00:52:55,606 | INFO | Client ('127.0.0.1', 65437) sent command: QUIT
+2026-12-04 00:52:55,606 | INFO | Client disconnected: ('127.0.0.1', 65434)
+2026-12-04 00:52:55,607 | INFO | Client ('127.0.0.1', 65439) sent command: PING
+2026-12-04 00:52:55,607 | INFO | Client connected: ('127.0.0.1', 65440)
+2026-12-04 00:52:55,607 | INFO | Client ('127.0.0.1', 65436) sent command: QUIT
+2026-12-04 00:52:55,607 | INFO | Client disconnected: ('127.0.0.1', 65435)
+2026-12-04 00:52:55,607 | INFO | Client ('127.0.0.1', 65440) sent command: PING
+2026-12-04 00:52:55,607 | INFO | Client connected: ('127.0.0.1', 65441)
+2026-12-04 00:52:55,607 | INFO | Client ('127.0.0.1', 65438) sent command: QUIT
+2026-12-04 00:52:55,608 | INFO | Client disconnected: ('127.0.0.1', 65437)
+2026-12-04 00:52:55,608 | INFO | Client ('127.0.0.1', 65441) sent command: PING
+2026-12-04 00:52:55,608 | INFO | Client connected: ('127.0.0.1', 65442)
+2026-12-04 00:52:55,608 | INFO | Client ('127.0.0.1', 65439) sent command: QUIT
+2026-12-04 00:52:55,608 | INFO | Client disconnected: ('127.0.0.1', 65436)
+2026-12-04 00:52:55,609 | INFO | Client ('127.0.0.1', 65442) sent command: PING
+2026-12-04 00:52:55,609 | INFO | Client connected: ('127.0.0.1', 65443)
+2026-12-04 00:52:55,609 | INFO | Client ('127.0.0.1', 65440) sent command: QUIT
+2026-12-04 00:52:55,609 | INFO | Client disconnected: ('127.0.0.1', 65438)
+2026-12-04 00:52:55,609 | INFO | Client ('127.0.0.1', 65443) sent command: PING
+2026-12-04 00:52:55,609 | INFO | Client connected: ('127.0.0.1', 65444)
+2026-12-04 00:52:55,610 | INFO | Client ('127.0.0.1', 65441) sent command: QUIT
+2026-12-04 00:52:55,610 | INFO | Client disconnected: ('127.0.0.1', 65439)
+2026-12-04 00:52:55,610 | INFO | Client ('127.0.0.1', 65444) sent command: PING
+2026-12-04 00:52:55,610 | INFO | Client connected: ('127.0.0.1', 65445)
+2026-12-04 00:52:55,610 | INFO | Client ('127.0.0.1', 65442) sent command: QUIT
+2026-12-04 00:52:55,610 | INFO | Client disconnected: ('127.0.0.1', 65440)
+2026-12-04 00:52:55,611 | INFO | Client ('127.0.0.1', 65445) sent command: PING
+2026-12-04 00:52:55,611 | INFO | Client connected: ('127.0.0.1', 65446)
+2026-12-04 00:52:55,611 | INFO | Client ('127.0.0.1', 65443) sent command: QUIT
+2026-12-04 00:52:55,611 | INFO | Client disconnected: ('127.0.0.1', 65441)
+2026-12-04 00:52:55,611 | INFO | Client ('127.0.0.1', 65446) sent command: PING
+2026-12-04 00:52:55,611 | INFO | Client connected: ('127.0.0.1', 65447)
+2026-12-04 00:52:55,611 | INFO | Client ('127.0.0.1', 65444) sent command: QUIT
+2026-12-04 00:52:55,612 | INFO | Client disconnected: ('127.0.0.1', 65442)
+2026-12-04 00:52:55,612 | INFO | Client ('127.0.0.1', 65447) sent command: PING
+2026-12-04 00:52:55,612 | INFO | Client connected: ('127.0.0.1', 65448)
+2026-12-04 00:52:55,612 | INFO | Client ('127.0.0.1', 65445) sent command: QUIT
+2026-12-04 00:52:55,612 | INFO | Client disconnected: ('127.0.0.1', 65443)
+2026-12-04 00:52:55,612 | INFO | Client ('127.0.0.1', 65448) sent command: PING
+2026-12-04 00:52:55,613 | INFO | Client connected: ('127.0.0.1', 65449)
+2026-12-04 00:52:55,613 | INFO | Client ('127.0.0.1', 65446) sent command: QUIT
+2026-12-04 00:52:55,613 | INFO | Client disconnected: ('127.0.0.1', 65444)
+2026-12-04 00:52:55,613 | INFO | Client ('127.0.0.1', 65449) sent command: PING
+2026-12-04 00:52:55,613 | INFO | Client connected: ('127.0.0.1', 65450)
+2026-12-04 00:52:55,613 | INFO | Client ('127.0.0.1', 65447) sent command: QUIT
+2026-12-04 00:52:55,614 | INFO | Client disconnected: ('127.0.0.1', 65445)
+2026-12-04 00:52:55,614 | INFO | Client ('127.0.0.1', 65450) sent command: PING
+2026-12-04 00:52:55,614 | INFO | Client connected: ('127.0.0.1', 65451)
+2026-12-04 00:52:55,614 | INFO | Client ('127.0.0.1', 65448) sent command: QUIT
+2026-12-04 00:52:55,614 | INFO | Client disconnected: ('127.0.0.1', 65446)
+2026-12-04 00:52:55,614 | INFO | Client ('127.0.0.1', 65451) sent command: PING
+2026-12-04 00:52:55,615 | INFO | Client connected: ('127.0.0.1', 65452)
+2026-12-04 00:52:55,615 | INFO | Client ('127.0.0.1', 65449) sent command: QUIT
+2026-12-04 00:52:55,615 | INFO | Client disconnected: ('127.0.0.1', 65447)
+2026-12-04 00:52:55,615 | INFO | Client ('127.0.0.1', 65452) sent command: PING
+2026-12-04 00:52:55,615 | INFO | Client connected: ('127.0.0.1', 65453)
+2026-12-04 00:52:55,615 | INFO | Client ('127.0.0.1', 65450) sent command: QUIT
+2026-12-04 00:52:55,616 | INFO | Client disconnected: ('127.0.0.1', 65448)
+2026-12-04 00:52:55,616 | INFO | Client ('127.0.0.1', 65453) sent command: PING
+2026-12-04 00:52:55,616 | INFO | Client connected: ('127.0.0.1', 65454)
+2026-12-04 00:52:55,616 | INFO | Client ('127.0.0.1', 65451) sent command: QUIT
+2026-12-04 00:52:55,616 | INFO | Client disconnected: ('127.0.0.1', 65449)
+2026-12-04 00:52:55,616 | INFO | Client ('127.0.0.1', 65454) sent command: PING
+2026-12-04 00:52:55,616 | INFO | Client connected: ('127.0.0.1', 65455)
+2026-12-04 00:52:55,617 | INFO | Client ('127.0.0.1', 65452) sent command: QUIT
+2026-12-04 00:52:55,617 | INFO | Client disconnected: ('127.0.0.1', 65450)
+2026-12-04 00:52:55,617 | INFO | Client ('127.0.0.1', 65455) sent command: PING
+2026-12-04 00:52:55,617 | INFO | Client connected: ('127.0.0.1', 65456)
+2026-12-04 00:52:55,617 | INFO | Client ('127.0.0.1', 65453) sent command: QUIT
+2026-12-04 00:52:55,617 | INFO | Client disconnected: ('127.0.0.1', 65451)
+2026-12-04 00:52:55,618 | INFO | Client ('127.0.0.1', 65456) sent command: PING
+2026-12-04 00:52:55,618 | INFO | Client connected: ('127.0.0.1', 65457)
+2026-12-04 00:52:55,618 | INFO | Client ('127.0.0.1', 65454) sent command: QUIT
+2026-12-04 00:52:55,618 | INFO | Client disconnected: ('127.0.0.1', 65452)
+2026-12-04 00:52:55,618 | INFO | Client ('127.0.0.1', 65457) sent command: PING
+2026-12-04 00:52:55,618 | INFO | Client connected: ('127.0.0.1', 65458)
+2026-12-04 00:52:55,619 | INFO | Client ('127.0.0.1', 65455) sent command: QUIT
+2026-12-04 00:52:55,619 | INFO | Client disconnected: ('127.0.0.1', 65453)
+2026-12-04 00:52:55,619 | INFO | Client ('127.0.0.1', 65458) sent command: PING
+2026-12-04 00:52:55,619 | INFO | Client ('127.0.0.1', 65456) sent command: QUIT
+2026-12-04 00:52:55,619 | INFO | Client disconnected: ('127.0.0.1', 65454)
+2026-12-04 00:52:55,619 | INFO | Client ('127.0.0.1', 65457) sent command: QUIT
+2026-12-04 00:52:55,619 | INFO | Client disconnected: ('127.0.0.1', 65455)
+2026-12-04 00:52:55,619 | INFO | Client ('127.0.0.1', 65458) sent command: QUIT
+2026-12-04 00:52:55,620 | INFO | Client disconnected: ('127.0.0.1', 65456)
+2026-12-04 00:52:55,620 | INFO | Client disconnected: ('127.0.0.1', 65457)
+2026-12-04 00:52:55,620 | INFO | Client disconnected: ('127.0.0.1', 65458)
